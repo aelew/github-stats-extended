@@ -4,6 +4,10 @@ exports[`Test /api/gist contract > should match the private missing-id response 
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -34,6 +38,10 @@ exports[`Test /api/gist contract > should match the public happy-path response s
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -140,6 +148,10 @@ exports[`Test /api/gist contract > should match the public many-params response 
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #123456;
@@ -257,6 +269,10 @@ exports[`Test /api/gist contract > should match the public missing-id response s
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }

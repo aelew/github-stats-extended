@@ -15,6 +15,10 @@ exports[`wakatime API > should parse hide_progress string 'false' as boolean fal
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -203,6 +207,10 @@ exports[`wakatime API > should parse hide_progress string 'true' as boolean true
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;

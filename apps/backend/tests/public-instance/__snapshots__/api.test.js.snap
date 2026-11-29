@@ -6,6 +6,10 @@ exports[`Test /api contract > should match the gradient-background response snap
         <title id="titleId">Anurag Hazra's GitHub Stats, Rank: A+</title>
         <desc id="descId">Total Stars Earned: 14099, Total Commits  (last year) : 200, Total PRs: 4000, Total Issues: 340, Contributed to (last year): 51</desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #ffffff;
@@ -248,6 +252,10 @@ exports[`Test /api contract > should match the private missing-username response
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -276,6 +284,10 @@ exports[`Test /api contract > should match the public blacklisted-username respo
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -306,6 +318,10 @@ exports[`Test /api contract > should match the public happy-path response snapsh
         <title id="titleId">Anurag Hazra's GitHub Stats, Rank: A+</title>
         <desc id="descId">Total Stars Earned: 14099, Total Commits  (last year) : 200, Total PRs: 4000, Total Issues: 340, Contributed to (last year): 51</desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -482,6 +498,10 @@ exports[`Test /api contract > should match the public many-params response snaps
         <title id="titleId">a custom title, Rank: A+</title>
         <desc id="descId">कुल अर्जित सितारे: 4100, कुल commits  (2024) : 200, कुल PR: 4000, कुल PR का विलय: 3200, मर्ज किए गए PRs प्रतिशत: 80.0, कुल PRs की समीक्षा की गई: 1234, कुल चर्चाएँ शुरू हुईं: 222, कुल चर्चाओं के उत्तर: 111, (पिछले वर्ष) में योगदान दिया: 51</desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #123456;
@@ -717,6 +737,10 @@ exports[`Test /api contract > should match the public missing-username response 
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -745,6 +769,10 @@ exports[`Test /api contract > should render error card in same theme as requeste
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#0a0f0b" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #abd200 }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #68b587 }
     .gray { fill: #858585 }

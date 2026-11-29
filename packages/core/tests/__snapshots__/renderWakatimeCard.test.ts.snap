@@ -14,6 +14,10 @@ exports[`Test Render WakaTime Card > should render correctly 1`] = `
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -199,6 +203,10 @@ exports[`Test Render WakaTime Card > should render correctly with compact layout
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -378,6 +386,10 @@ exports[`Test Render WakaTime Card > should render correctly with compact layout
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -557,6 +569,10 @@ exports[`Test Render WakaTime Card > should render correctly with gradient backg
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #ffffff;
@@ -749,6 +765,10 @@ exports[`Test Render WakaTime Card > should render correctly with percent displa
         <title id="titleId"></title>
         <desc id="descId"></desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;

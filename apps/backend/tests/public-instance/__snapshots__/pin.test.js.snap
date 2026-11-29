@@ -4,6 +4,10 @@ exports[`Test /api/pin contract > should match the private missing-username resp
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -32,6 +36,10 @@ exports[`Test /api/pin contract > should match the private non-whitelisted usern
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -62,6 +70,10 @@ exports[`Test /api/pin contract > should match the public archived-repo response
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -194,6 +206,10 @@ exports[`Test /api/pin contract > should match the public blacklisted-username r
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -224,6 +240,10 @@ exports[`Test /api/pin contract > should match the public happy-path response sn
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -351,6 +371,10 @@ exports[`Test /api/pin contract > should match the public many-params response s
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #123456;
@@ -522,6 +546,10 @@ exports[`Test /api/pin contract > should match the public missing-params respons
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -550,6 +578,10 @@ exports[`Test /api/pin contract > should render error card in same theme as requ
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#0a0f0b" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #abd200 }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #68b587 }
     .gray { fill: #858585 }

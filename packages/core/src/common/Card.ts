@@ -328,6 +328,10 @@ class Card {
         <title id="titleId">${encodeHTML(this.a11yTitle)}</title>
         <desc id="descId">${encodeHTML(this.a11yDesc)}</desc>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: ${this.colors.light.titleColor};

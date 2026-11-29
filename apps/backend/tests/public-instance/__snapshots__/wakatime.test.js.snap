@@ -4,6 +4,10 @@ exports[`Test /api/wakatime contract > should match the private missing-username
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -32,6 +36,10 @@ exports[`Test /api/wakatime contract > should match the private non-whitelisted 
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -62,6 +70,10 @@ exports[`Test /api/wakatime contract > should match the public happy-path respon
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -246,6 +258,10 @@ exports[`Test /api/wakatime contract > should match the public inaccessible-prof
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2f80ed;
@@ -367,6 +383,10 @@ exports[`Test /api/wakatime contract > should match the public many-params respo
         <title id="titleId"/>
         <desc id="descId"/>
         <style>
+          text {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+          }
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #ff3456;
@@ -541,6 +561,10 @@ exports[`Test /api/wakatime contract > should match the public missing-username 
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
     .gray { fill: #858585 }
@@ -569,6 +593,10 @@ exports[`Test /api/wakatime contract > should render error card in same theme as
 {
   "content": "<svg width="576.5" height="120" viewBox="0 0 576.5 120" fill="#0a0f0b" xmlns="http://www.w3.org/2000/svg">
     <style>
+    text {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
     .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #abd200 }
     .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #68b587 }
     .gray { fill: #858585 }
